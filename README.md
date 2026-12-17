@@ -1,11 +1,5 @@
 # Proyek Akhir: Menyelesaikan Permasalahan Perusahaan Edutech
 
-- **Nama:** Nisrina Izza Nur Aisyah
-- **Email:** nisrinaizza.na@gmail.com
-- **Id Dicoding:** nisrina_izza
-
----
-
 ## Business Understanding
 
 Jaya Jaya Institut merupakan institusi pendidikan perguruan tinggi yang telah berdiri sejak tahun 2000 dan telah mencetak banyak lulusan bereputasi baik. Namun, institusi ini masih menghadapi permasalahan serius berupa tingginya angka mahasiswa yang tidak menyelesaikan pendidikannya (*dropout*), yaitu mencapai **32,12% (1.421 dari 4.424 mahasiswa)**.
@@ -22,19 +16,28 @@ Jaya Jaya Institut merupakan institusi pendidikan perguruan tinggi yang telah be
 4. **Business Dashboard:** Membangun *dashboard* interaktif menggunakan **Looker Studio** untuk memonitor performa siswa, faktor risiko finansial, dan daftar pantauan mahasiswa aktif berisiko tinggi.
 5. **Deployment Prototype Machine Learning:** Membangun aplikasi web interaktif menggunakan **Streamlit** dan men-*deploy*-nya ke **Streamlit Community Cloud** agar dapat diakses secara *remote*.
 
+### Live Demo – Streamlit Application
+
+Aplikasi prediksi risiko *dropout* mahasiswa dapat diakses secara online melalui tautan berikut:
+
+**[Open Streamlit Application](https://data-science-dicoding-final.streamlit.app/)**
+
 ### Persiapan
 
-**Sumber data:** [Students' Performance Dataset — Dicoding Academy](https://github.com/dicodingacademy/dicoding_dataset/blob/main/students_performance/README.md) (4.424 baris, 37 kolom, tanpa *missing values* maupun duplikasi).
+**Sumber data:** [Students' Performance Dataset — Dicoding Academy](https://github.com/dicodingacademy/dicoding_dataset/blob/main/students_performance/README.md)
 
 **Setup environment:**
+
 ```bash
 # 1. Buat dan aktifkan virtual environment (opsional namun disarankan)
 python -m venv venv
 
 # Windows
 venv\Scripts\activate
+
 # macOS / Linux
 source venv/bin/activate
 
 # 2. Install seluruh library yang dibutuhkan
 pip install -r requirements.txt
+```
